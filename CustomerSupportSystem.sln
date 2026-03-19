@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CustomerSupportAPI", "..\CustomerSupportAPI\CustomerSupportAPI.csproj", "{6E93D884-04E7-23B2-1F7D-A6F9D6FB38EA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CustomerSupportUI", "..\CustomerSupportUI\CustomerSupportUI.csproj", "{F1017531-354A-D455-9F9E-771EFC57A0B1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6E93D884-04E7-23B2-1F7D-A6F9D6FB38EA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6E93D884-04E7-23B2-1F7D-A6F9D6FB38EA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6E93D884-04E7-23B2-1F7D-A6F9D6FB38EA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6E93D884-04E7-23B2-1F7D-A6F9D6FB38EA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F1017531-354A-D455-9F9E-771EFC57A0B1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F1017531-354A-D455-9F9E-771EFC57A0B1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F1017531-354A-D455-9F9E-771EFC57A0B1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F1017531-354A-D455-9F9E-771EFC57A0B1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0A457091-665F-4541-A241-571EAE5D6DCA}
+	EndGlobalSection
+EndGlobal
